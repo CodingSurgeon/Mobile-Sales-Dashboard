@@ -15,7 +15,7 @@ buying behavior through interactive visuals and filters.
 
 | Field | Info |
 |---|---|
-| Source File | Day_-_30_-_Mobile_Sales_Data.xlsx |
+| Source File | Mobile_Sales_Data.xlsx |
 | Total Records | 1,000 transactions |
 | Time Period | October 2021 – July 2022 |
 | Columns | 14 fields |
@@ -45,7 +45,7 @@ buying behavior through interactive visuals and filters.
 
 - **Power BI Desktop** — Dashboard design & visualization
 - **Microsoft Excel** — Raw data source (.xlsx)
-- **DAX** — Measures for KPIs (Total Sales, Average, Transaction Count)
+- **DAX** — Measures for KPIs (Total Sales, Average, Transaction Count, Total Quantity)
 
 ## 🚀 How to Use
 
@@ -60,4 +60,4 @@ buying behavior through interactive visuals and filters.
 | File | Description |
 |---|---|
 | `Mobile_sales_dashboard.pbix` | Power BI dashboard file |
-| `Day_-_30_-_Mobile_Sales_Data.xlsx` | Raw sales dataset (1000 rows) |
+| `Mobile_Sales_Data.xlsx` | Raw sales dataset (1000 rows) |
